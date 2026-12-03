@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/taint-guard",
+  "name": "@zkz-william/taint-guard",
   "version": "0.1.0",
   "description": "Runtime taint tracking for JavaScript to prevent XSS, injection, and data leaks",
   "main": "src/index.js",
