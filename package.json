@@ -1,10 +1,17 @@
 {
-  "name": "taint-guard",
+  "name": "@zkzwilliamzhou/taint-guard",
   "version": "0.1.0",
   "description": "Runtime taint tracking for JavaScript to prevent XSS, injection, and data leaks",
   "main": "src/index.js",
   "type": "module",
-  "keywords": ["security", "taint", "xss", "runtime", "propagation", "javascript"],
+  "keywords": [
+    "security",
+    "taint",
+    "xss",
+    "runtime",
+    "propagation",
+    "javascript"
+  ],
   "license": "MIT",
   "scripts": {
     "test": "node --test test/*.test.js",
