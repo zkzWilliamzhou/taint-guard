@@ -1,5 +1,7 @@
 # taint-guard
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 **Runtime taint tracking for JavaScript — detect untrusted data flows before they reach sensitive sinks.**
 
 ## Problem
@@ -47,7 +49,7 @@ document.body.innerHTML = `<div>${userInput}</div>`;
 ## Installation
 
 ```bash
-npm install taint-guard
+npm installNone github:zkzWilliamzhou/taint-guard
 ```
 
 ## Quick Start
